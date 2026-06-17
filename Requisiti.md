@@ -56,3 +56,5 @@
 ### Estendibilità
 Il progetto deve permettere l’aggiunta di nuovi personaggi e/o tecniche speciali senza modificare la logica del combattimento
 Il sistema deve poter essere adattato in futuro ad altre interfacce, per esempio web o mobile
+
+---
