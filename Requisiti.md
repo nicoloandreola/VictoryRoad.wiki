@@ -47,8 +47,16 @@
 * Se il giocatore vince, ottiene esperienza e può scegliere di apprendere **UNA** tra tutte le tecniche speciali dell’avversario sconfitto
 * Se il giocatore perde, non può effetuare questa scelta e non ottiene nuove tecniche
 * Al termine del duello viene mostrato un riepilogo con esito, eventuali tecniche apprese e miglioramento statistiche
-* Dopodichè si torna al menù principale dove sono mostrati tutti i livelli e gli avversari
+* Dopodichè si torna alla schermata principale dove sono mostrati tutti i livelli e gli avversari
 * L'avversario appena sconfitto non sarà più disponibile e il giocatore potrà passare al prossimo 
+
+---
+
+### Gestione GUI
+* L’applicazione fornisce un’interfaccia grafica realizzata con JavaFX
+* La schermata iniziale permette di creare una nuova partita o caricare una partita esistente
+* La schermata principale mostra le informazioni del protagonista, il livello e tutti i vari avversari
+* La schermata di duello mostra, stamina, punteggio, azioni disponibili e log degli eventi
 
 ---
 
