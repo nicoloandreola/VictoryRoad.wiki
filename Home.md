@@ -20,7 +20,7 @@ Ciascun protagonista all'inizio ha una sola tecnica speciale, ma, sconfiggendo i
 
 ## Indice della Wiki
 
-* [Requisiti e Traccia](Requisiti-e-Traccia)
+* [Requisiti e Traccia](https://github.com/nicoloandreola/VictoryRoad/wiki/Requisiti)
 * [Funzionalità](Funzionalita)
 * [Architettura](Architettura)
 * [Responsabilità delle Classi](Responsabilita-delle-Classi)
