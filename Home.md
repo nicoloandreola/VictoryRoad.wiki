@@ -20,15 +20,15 @@ Ciascun protagonista all'inizio ha una sola tecnica speciale, ma, sconfiggendo i
 
 ## Indice della Wiki
 
-* [Requisiti e Traccia](https://github.com/nicoloandreola/VictoryRoad/wiki/Requisiti)
-* [Architettura e Metodologie]()
+* [Requisiti & Traccia](https://github.com/nicoloandreola/VictoryRoad/wiki/Requisiti)
+* [Architettura & Metodologie]()
 * [Responsabilità delle Classi](Responsabilita-delle-Classi)
-* [Interfacce e Astrazioni](Interfacce-e-Astrazioni)
+* [Interfacce & Astrazioni](Interfacce-e-Astrazioni)
 * [Principi SOLID](Principi-SOLID)
 * [Persistenza dei Dati](Persistenza-dei-Dati)
 * [Interfaccia Grafica](Interfaccia-Grafica)
-* [Estendibilità e Miglioramenti Futuri](Estendibilita)
-* [Problemi e Soluzioni](Problemi-e-Soluzioni)
+* [Estendibilità & Miglioramenti Futuri](Estendibilita)
+* [Problemi & Soluzioni](https://github.com/nicoloandreola/VictoryRoad/wiki/Problemi-&-Soluzioni)
 * [Uso dell'AI](Uso-dell-AI)
 
 ---
