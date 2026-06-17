@@ -3,14 +3,17 @@
 * All’inizio della nuova partita, l’utente può scegliere uno tra tre personaggi principali disponibili
 * Nella schermata di selezione, per ognuno di essi, vengono mostrati: nome, descrizione, statistiche di base e tecnica speciale iniziale
 * L’utente può selezionare uno dei tre personaggi e confermare la scelta
-* Dopo aver confermato la scelta, l’applicazione crea una nuova partita associata a quel personaggio 
+* Dopo aver confermato la scelta, l’applicazione crea una nuova partita associata a quel personaggio
+* Il gioco è costituito da **7 LIVELLI** e ad ognuno di essi sono associati un campo da gioco caratteristico e **3 AVVERSARI**
+* Per completare il livello e passare al successivo, il protagonista deve sconfiggere tutti e 3 gli avversari
+* Il campo in cui si gioca potrebbe variare le statistiche del protagonista 
 ---
 
 ### Gestione Protagonista
-* Ogni protagonista è descritto da nome, livello, esperienza, statistiche base e tecniche speciali
-* Le statistiche base di ogni protagonista sono: attacco, difesa, salute e stamina
-* Quando il protagonista ottiene abbastanza esperienza, aumenta di livello
-* A ogni aumento di livello le sue statistiche di base migliorano
+* Ogni protagonista è descritto da nome, overall, statistiche base e tecniche speciali
+* L'overall rappresenta il suo "valore generale" ed è dato dalla media aritmetica delle sue statistiche di base
+* Le statistiche base di ogni protagonista sono: attacco, dribbling, velocità, difesa, e stamina
+* Ad ogni vittoria le sue statistiche di base, ed eventualmente il suo overall, migliorano 
 * Il protagonista può possedere più tecniche speciali
 * Il protagonista non può apprendere una tecnica speciale finchè non sconfigge un avversario che la usa
 * Le tecniche speciali possono essere sia offensive che difensive
@@ -18,31 +21,34 @@
 ---
 
 ### Gestione Avversari
-* L’applicazione contiene una lista di avversari affrontabili
-* Ogni avversario ha nome, livello, statistiche e almeno una tecnica speciale
-* L’utente può selezionare un avversario da affrontare
-* Gli avversari più forti forniscono più esperienza in caso di vittoria
-* Alcuni avversari possono essere bloccati finché il personaggio non raggiunge un livello minimo
+* Anche ogni avversario ha nome, overall, statistiche di base e almeno una tecnica speciale 
+* L’utente può selezionare un avversario da affrontare tra quelli sbloccati
+* Una volta che un avversario è stato sconfitto non si potrà più giocare contro di lui 
+* Gli avversari più forti aumentano maggiormente le statistiche del protagonista in caso di vittoria
+* Gli avversari dei livelli successivi saranno bloccati finché il personaggio non sconfigge tutti gli altri 
 
 ---
 
 ### Gestione Duello 1vs1
 * Il duello si svolge a turni tra il protagonista e l’avversario
-* Durante il proprio turno il giocatore può scegliere un’azione tra TIRO, PARATA e TECNICA SPECIALE
-* L'azione TIRO infligge danno in base alle statistiche di attacco dell’protagonista e difesa dell'avversario
-* L’azione PARATA riduce il danno subito nel turno successivo in base alle statistiche di difesa del protagonista e attacco dell'avversario
-* L'azione TECNICA SPECIALE apre un menu con tutte le tecniche sbloccate, sia quelle difensive che quelle offensive
+* Durante il proprio turno il giocatore può scegliere un’azione tra **TIRO**, **PARATA** e **TECNICA SPECIALE**
+* L'azione **TIRO** infligge danno in base alle statistiche di attacco dell’protagonista e difesa dell'avversario
+* L’azione **PARATA** riduce il danno subito nel turno successivo nel caso in cui l'avversario attacchi
+* L'azione **TECNICA SPECIALE** apre un menu con tutte le tecniche sbloccate, sia quelle difensive che quelle offensive
 * Il giocatore non può usare una tecnica speciale se non ha abbastanza stamina
 * Il turno dell’avversario viene gestito automaticamente dall’applicazione
-* Ogni volta che la salute dell'avversario arriva a zero si segna un gol
+* Ogni volta che la stamina dell'avversario arriva a zero si segna un gol
+* Dopo ogni gol, la stamina di entrambi i personaggi viene ripristinata
 * Il duello termina quando il primo personaggio arriva a 3 gol
 
 ---
 
 ### Gestione Fine Duello
-* Se il giocatore vince, ottiene esperienza e apprende automaticamente tutte le tecniche speciali dell’avversario sconfitto
-* Se il giocatore perde, non ottiene nuove tecniche e perde un po' della sua esperienza
-* Al termine del duello viene mostrato un riepilogo con esito, esperienza ottenuta ed eventuali tecniche apprese
+* Se il giocatore vince, ottiene esperienza e può scegliere di apprendere **UNA** tra tutte le tecniche speciali dell’avversario sconfitto
+* Se il giocatore perde, non può effetuare questa scelta e non ottiene nuove tecniche
+* Al termine del duello viene mostrato un riepilogo con esito, eventuali tecniche apprese e miglioramento statistiche
+* Dopodichè si torna al menù principale dove sono mostrati tutti i livelli e gli avversari
+* L'avversario appena sconfitto non sarà più disponibile e il giocatore potrà passare al prossimo 
 
 ---
 
@@ -54,7 +60,7 @@
 ---
 
 ### Estendibilità
-Il progetto deve permettere l’aggiunta di nuovi personaggi e/o tecniche speciali senza modificare la logica del combattimento
-Il sistema deve poter essere adattato in futuro ad altre interfacce, per esempio web o mobile
-
+* Il progetto deve permettere l’aggiunta di nuovi personaggi, tecniche speciali e/o livelli senza modificare la logica del combattimento
+* Il sistema deve poter essere adattato in futuro ad altre interfacce, per esempio web o mobile
+* In una futura estensione, la selezione dei livelli potrebbe essere sostituita da una mappa esplorabile
 ---
