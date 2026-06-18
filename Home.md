@@ -1,5 +1,12 @@
 # Welcome to the VictoryRoad wiki!
 
+## Descrizione 
+
+VictoryRoad è un GDR a tema calcio (fantasy) ispirato alla serie anime Inazuma Eleven. Gli alieni hanno invaso il pianeta Terra con l'obbiettivo di eliminare il calcio per sempre: l'unico modo per fermarli è sconfiggerli sul campo! <br> 
+Il giocatore potrà scegliere tra 3 protagonisti diversi per iniziare l'avventura e provare a raggiungere l'obbiettivo, affrontando avversari in duelli  1 contro 1, salendo di livello e migliorando le sue statistiche. <br> 
+Il fulcro del gioco sono le tecniche speciali. Ciascun protagonista all'inizio ha una sola tecnica speciale, ma, sconfiggendo i nemici, può apprenderne delle nuove: il giocatore sarà chiamato a sceglierne una dopo ogni vittoria e dovrà valutare la migliore per rendere il proprio personaggio più forte!    
+
+
 > [!NOTE]
 > Questa Wiki, oltre a contenere una breve descrizione del gioco, descrive:
 > * le scelte progettuali e l’organizzazione del codice
@@ -8,13 +15,6 @@
 > * come è stata garantita la persistenza
 > * meccanismi messi a disposizione per poter integrare nuove funzionalità
 > * l’uso degli strumenti AI nello sviluppo del progetto
-
-
-## Descrizione 
-
-VictoryRoad è un GDR a tema calcio (fantasy) ispirato alla serie anime Inazuma Eleven. Gli alieni hanno invaso il pianeta Terra con l'obbiettivo di ###  eliminare il calcio per sempre: l'unico modo per fermarli è sconfiggerli sul campo! <br> 
-Il giocatore potrà scegliere tra 3 protagonisti diversi per iniziare l'avventura e provare a raggiungere l'obbiettivo, affrontando avversari in duelli  1 contro 1, guadagnando esperienza e migliorando le sue statistiche. <br> 
-Ciascun protagonista all'inizio ha una sola tecnica speciale, ma, sconfiggendo i nemici, può apprenderne delle nuove dopo ogni vittoria. 
 
 ***
 
