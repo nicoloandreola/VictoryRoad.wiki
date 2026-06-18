@@ -43,7 +43,7 @@ Il fulcro del gioco sono le tecniche speciali. Ciascun protagonista all'inizio h
 ---
 
 ## Avvio rapido
-Grazie all'alta portabilità di gradle, fornita tramite il gradle Wrapped, è possibile avviare il progetto semplicemente con i seguenti comandi, anche se non si hanno tutti gli strumenti necessari installati sulla propria macchina.
+Grazie all'alta portabilità di Gradle, fornita tramite il **Gradle Wrapper**, è possibile avviare il progetto semplicemente con i seguenti comandi, anche se non si hanno tutti gli strumenti necessari installati sulla propria macchina (pensano a tutto gli script gradlew e gradlew.bat eventualmente).
 ```bash
 git clone <url>
 cd <repo>
