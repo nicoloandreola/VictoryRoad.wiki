@@ -12,7 +12,7 @@
 ### Gestione Protagonista
 * Ogni protagonista è descritto da nome, overall, statistiche base e tecniche speciali
 * L'overall rappresenta il suo "valore generale" ed è dato dalla media aritmetica delle sue statistiche di base
-* Le statistiche base di ogni protagonista sono: attacco, dribbling, velocità, difesa, resistenza e stamina
+* Le statistiche base di ogni protagonista sono: attacco, difesa, agilità, resistenza e stamina
 * Ad ogni vittoria le sue statistiche di base migliorano 
 * Quando le statistiche base migliorano, anche l’overall viene ricalcolato e può migliorare
 * Il protagonista può possedere più tecniche speciali
@@ -33,9 +33,10 @@
 
 ### Gestione Duello 1vs1
 * Il duello si svolge a turni tra il protagonista e l’avversario
-* Durante il proprio turno il giocatore può scegliere un’azione tra **TIRO**, **PARATA** e **TECNICA SPECIALE**
-* L'azione **TIRO** infligge danno in base alle statistiche di attacco dell’protagonista e difesa dell'avversario
-* L’azione **PARATA** riduce il danno subito nel turno successivo nel caso in cui l'avversario attacchi
+* Durante il proprio turno il giocatore può scegliere un’azione tra **TIRO**, **PARATA**, **DRIBBLING** e **TECNICA SPECIALE**
+* L'azione **TIRO** infligge danno in base alle statistiche di attacco del protagonista e difesa dell'avversario
+* L’azione **PARATA** permette di recuperare parte della resistenza del personaggio in base alla sua statistica di difesa
+* L'azione **DRIBBLING** sfrutta la statistica di agilità per recuperare parte della stamina del personaggio e averne di più nel turno successivo
 * L'azione **TECNICA SPECIALE** apre un menu con tutte le tecniche sbloccate, sia quelle difensive che quelle offensive
 * Il giocatore non può usare una tecnica speciale se non ha abbastanza stamina
 * Il turno dell’avversario viene gestito automaticamente dall’applicazione
@@ -46,11 +47,12 @@
 ---
 
 ### Gestione Fine Duello
-* Se il giocatore vince, ottiene esperienza e può scegliere di apprendere **UNA** tra tutte le tecniche speciali dell’avversario sconfitto
-* Se il giocatore perde, non può effetuare questa scelta e non ottiene nuove tecniche
+* Se il giocatore vince, può scegliere di apprendere **UNA** tra tutte le tecniche speciali dell’avversario sconfitto
+* Se il giocatore perde, non può effettuare questa scelta e non ottiene nuove tecniche
 * Al termine del duello viene mostrato un riepilogo con esito, eventuali tecniche apprese e miglioramento statistiche
 * Dopodichè si torna alla schermata principale dove sono mostrati tutti i livelli e gli avversari
-* L'avversario appena sconfitto non sarà più disponibile e il giocatore potrà passare al prossimo 
+* L'avversario appena sconfitto non sarà più disponibile e il giocatore potrà passare al prossimo
+* Se il giocatore perde, l’avversario non viene considerato sconfitto e potrà essere affrontato nuovamente 
 
 ---
 
@@ -59,13 +61,15 @@
 * La schermata iniziale permette di creare una nuova partita o caricare una partita esistente
 * La schermata principale mostra le informazioni del protagonista, il livello e tutti i vari avversari
 * La schermata di duello mostra, stamina, punteggio, azioni disponibili e log degli eventi
+* Dopo aver completato il settimo livello, la partita viene considerata completata e viene mostrata una schermata finale di vittoria
 
 ---
 
 ### Salvataggio e Caricamento (Persistenza)
 * L’utente può salvare lo stato della partita prima di chiudere il gioco
 * Alla riapertura dell’applicazione, l’utente può continuare da un salvataggio precedente schiacciando sul pulsante "Carica partita"
-* Caricando una partita salvata, l’applicazione ripristina il personaggio scelto, le statistiche, l'overall, il livello raggiunto e le tecniche apprese
+* Caricando una partita salvata, l’applicazione ripristina il personaggio scelto, le statistiche, l'overall e le tecniche apprese
+* Il salvataggio mantiene anche l’elenco degli avversari già sconfitti e lo stato di avanzamento nei livelli
 
 ---
 
