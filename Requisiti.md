@@ -6,16 +6,18 @@
 * Dopo aver confermato la scelta, l’applicazione crea una nuova partita associata a quel personaggio
 * Il gioco è costituito da **7 LIVELLI** e ad ognuno di essi sono associati un campo da gioco caratteristico e **3 AVVERSARI**
 * Per completare il livello e passare al successivo, il protagonista deve sconfiggere tutti e 3 gli avversari
-* Il campo in cui si gioca potrebbe variare le statistiche del protagonista 
+* Ogni campo da gioco può applicare modificatori **TEMPORANEI** alle statistiche dei personaggi durante il duello 
 ---
 
 ### Gestione Protagonista
 * Ogni protagonista è descritto da nome, overall, statistiche base e tecniche speciali
 * L'overall rappresenta il suo "valore generale" ed è dato dalla media aritmetica delle sue statistiche di base
-* Le statistiche base di ogni protagonista sono: attacco, dribbling, velocità, difesa, e stamina
-* Ad ogni vittoria le sue statistiche di base, ed eventualmente il suo overall, migliorano 
+* Le statistiche base di ogni protagonista sono: attacco, dribbling, velocità, difesa, resistenza e stamina
+* Ad ogni vittoria le sue statistiche di base migliorano 
+* Quando le statistiche base migliorano, anche l’overall viene ricalcolato e può migliorare
 * Il protagonista può possedere più tecniche speciali
 * Il protagonista non può apprendere una tecnica speciale finchè non sconfigge un avversario che la usa
+* Il protagonista non può apprendere due volte la stessa tecnica speciale
 * Le tecniche speciali possono essere sia offensive che difensive
 
 ---
@@ -37,8 +39,8 @@
 * L'azione **TECNICA SPECIALE** apre un menu con tutte le tecniche sbloccate, sia quelle difensive che quelle offensive
 * Il giocatore non può usare una tecnica speciale se non ha abbastanza stamina
 * Il turno dell’avversario viene gestito automaticamente dall’applicazione
-* Ogni volta che la stamina dell'avversario arriva a zero si segna un gol
-* Dopo ogni gol, la stamina di entrambi i personaggi viene ripristinata
+* Ogni volta che la resistenza dell'avversario arriva a zero si segna un gol
+* Dopo ogni gol, la resistenza e la stamina di entrambi i personaggi viene ripristinata
 * Il duello termina quando il primo personaggio arriva a 3 gol
 
 ---
@@ -63,7 +65,7 @@
 ### Salvataggio e Caricamento (Persistenza)
 * L’utente può salvare lo stato della partita prima di chiudere il gioco
 * Alla riapertura dell’applicazione, l’utente può continuare da un salvataggio precedente schiacciando sul pulsante "Carica partita"
-* Caricando una partita salvata, l’applicazione ripristina il personaggio scelto, le statistiche, il livello, l’esperienza e le tecniche apprese
+* Caricando una partita salvata, l’applicazione ripristina il personaggio scelto, le statistiche, l'overall, il livello raggiunto e le tecniche apprese
 
 ---
 
