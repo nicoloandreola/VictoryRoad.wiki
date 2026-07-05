@@ -1,3 +1,6 @@
-# Design e Progettazione
-Uno dei primi problemi riscontrati è stato quello di capire come unire il calcio alle meccaniche di un GDR: per renderlo il più possibile tale ho subito abbandonato l'idea di gestire un'intera squadra e organizzare tutto il gioco in vere partite da calcio 11v11, preferendo la strada di match 1v1 con il proprio protagonista. <br>
+## Design e Progettazione
+Uno dei primi problemi riscontrati è stato quello di capire come unire il calcio alle meccaniche di un GDR: per renderlo il più possibile tale ho subito abbandonato l'idea di gestire un'intera squadra e organizzare tutto il gioco in vere partite da calcio 11v11, preferendo la strada di match 1v1 con il proprio protagonista. 
+
 Inoltre, inizialmente, dopo ogni vittoria il protagonista acquisiva automaticamente **TUTTE** le tecniche speciali dell'avversario sconfitto: in questo modo però dopo pochi livelli il protagonista diventava troppo forte e pieno di abilità. Potendone apprendere solo **UNA** invece, questo non accade più e soprattutto il gioco risulta essere più “di ruolo”, in quanto il personaggio si specializza e impone una decisione significativa. 
+
+Sempre con lo stesso scopo ho scelto che per passare al livello successivo, al giocatore basta sconfiggere **UN SOLO** avversario e non tutti in modo che i due avversari rappresentano una sorta di "percorsi alternativi" tra cui il protagonista deve scegliere, sapendo che ognuno offre ricompense (tecniche) diverse. L'altro avversario resta comunque affrontabile, diventando una sfida opzionale per ottenere un’altra ricompensa e per completare il livello al 100%
