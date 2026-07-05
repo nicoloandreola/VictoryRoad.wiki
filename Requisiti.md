@@ -4,8 +4,8 @@
 * Nella schermata di selezione, per ognuno di essi, vengono mostrati: nome, descrizione, statistiche di base e tecnica speciale iniziale
 * L’utente può selezionare uno dei tre personaggi e confermare la scelta
 * Dopo aver confermato la scelta, l’applicazione crea una nuova partita associata a quel personaggio
-* Il gioco è costituito da **7 LIVELLI** e ad ognuno di essi sono associati un campo da gioco caratteristico e **3 AVVERSARI**
-* Per completare il livello e passare al successivo, il protagonista deve sconfiggere tutti e 3 gli avversari
+* Il gioco è costituito da **7 LIVELLI** e ad ognuno di essi sono associati un campo da gioco caratteristico e **2 AVVERSARI**
+* Per completare il livello e passare al successivo, al protagonista basta sconfiggere uno degli avversari
 * Ogni campo da gioco può applicare modificatori **TEMPORANEI** alle statistiche dei personaggi durante il duello 
 ---
 
@@ -18,7 +18,7 @@
 * Il protagonista può possedere più tecniche speciali
 * Il protagonista non può apprendere una tecnica speciale finchè non sconfigge un avversario che la usa
 * Il protagonista non può apprendere due volte la stessa tecnica speciale
-* Le tecniche speciali possono essere sia offensive che difensive
+* Le tecniche speciali possono essere **OFFENSIVE**, **DIFENSIVE**, o di **SUPPORTO**
 
 ---
 
@@ -27,7 +27,7 @@
 * L’utente può selezionare un avversario da affrontare tra quelli sbloccati
 * Una volta che un avversario è stato sconfitto non si potrà più giocare contro di lui 
 * Gli avversari più forti aumentano maggiormente le statistiche del protagonista in caso di vittoria
-* Gli avversari dei livelli successivi saranno bloccati finché il personaggio non sconfigge tutti gli altri 
+* Gli avversari dei livelli successivi saranno bloccati finché il personaggio non ne sconfigge almeno uno del livello attuale 
 
 ---
 
