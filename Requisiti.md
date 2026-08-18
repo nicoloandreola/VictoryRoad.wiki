@@ -32,14 +32,16 @@
 ---
 
 ### Gestione Duello 1vs1
-* Il duello si svolge a turni tra il protagonista e l’avversario
-* Durante il proprio turno il giocatore può scegliere un’azione tra **TIRO**, **PARATA**, **DRIBBLING** e **TECNICA SPECIALE**
+* Il duello si svolge a turni tra il protagonista e l’avversario: a turno uno è l'attaccante e l'altro il difensore
+* Quando attacca il giocatore può scegliere un’azione tra **TIRO**, **DRIBBLING** e **TECNICA SPECIALE**
+* Quando difende invece può scegliere tra **PARATA**, **CONTRASTO** e **TECNICA SPECIALE**
 * L'azione **TIRO** infligge danno in base alle statistiche di attacco del protagonista e difesa dell'avversario
-* L’azione **PARATA** permette di recuperare parte della resistenza del personaggio in base alla sua statistica di difesa
-* L'azione **DRIBBLING** sfrutta la statistica di agilità per recuperare parte della stamina del personaggio e averne di più nel turno successivo
-* L'azione **TECNICA SPECIALE** apre un menu con tutte le tecniche sbloccate, sia quelle difensive che quelle offensive
+* L’azione **PARATA** permette di limitare i danni in base alla statistica di difesa
+* L'azione **DRIBBLING** permette di attaccare anche nel turno successivo se va a buon fine
+* L'azione **CONTRASTO** prova a togliere il possesso all'avversario quando esegue un dribbling
+* L'azione **TECNICA SPECIALE** apre un menu con tutte le tecniche sbloccate, che siano quelle difensive o quelle offensive
 * Il giocatore non può usare una tecnica speciale se non ha abbastanza stamina
-* Il turno dell’avversario viene gestito automaticamente dall’applicazione
+* La scelta dell'azione dell’avversario viene gestita automaticamente dall’applicazione
 * Ogni volta che la resistenza dell'avversario arriva a zero si segna un gol
 * Dopo ogni gol, la resistenza e la stamina di entrambi i personaggi viene ripristinata
 * Il duello termina quando il primo personaggio arriva a 3 gol
