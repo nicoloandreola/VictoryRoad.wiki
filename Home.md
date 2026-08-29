@@ -21,11 +21,11 @@ Il fulcro del gioco sono le tecniche speciali. Ciascun protagonista all'inizio h
 ## Indice della Wiki
 
 * [Requisiti & Traccia](https://github.com/nicoloandreola/VictoryRoad/wiki/Requisiti)
-* [Architettura & Metodologie]()
+* [Architettura & Metodologie](https://github.com/nicoloandreola/VictoryRoad/wiki/Persistenza-dei-Dati)
 * [Responsabilità delle Classi](Responsabilita-delle-Classi)
 * [Interfacce & Astrazioni](Interfacce-e-Astrazioni)
 * [Principi SOLID](Principi-SOLID)
-* [Persistenza dei Dati](Persistenza-dei-Dati)
+* [Persistenza dei Dati](https://github.com/nicoloandreola/VictoryRoad/wiki/Persistenza-dei-Dati)
 * [Interfaccia Grafica](Interfaccia-Grafica)
 * [Estendibilità & Miglioramenti Futuri](Estendibilita)
 * [Problemi & Soluzioni](https://github.com/nicoloandreola/VictoryRoad/wiki/Problemi-&-Soluzioni)
