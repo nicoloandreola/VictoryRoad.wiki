@@ -1,3 +1,3 @@
-Per la relazione/Wiki è un esempio molto pulito di DIP + OCP senza complicare inutilmente il progetto
+Per la relazione/Wiki è un esempio molto pulito di DIP + OCP senza complicare inutilmente il progetto: l'interfaccia Persistence astrae il meccanismo concreto di memorizzazione, mentre XMLPersistence implementa effettivamente lettura e scrittura tramite DOM
 
 SAX avrebbe più senso con XML molto grandi perché legge il documento sequenzialmente senza caricarlo interamente in memoria, per un salvataggio di poche decine di righe sarebbe solamente più complicato, DOM scelta migliore per il nostro progetto che contiene file relativamente piccoli
