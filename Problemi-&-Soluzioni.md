@@ -18,3 +18,18 @@ Questa soluzione ha inoltre permesso di "modellare" come azioni anche le tecnich
 <p align="center">
   <img width="850" height="450" alt="immagine" src="https://github.com/user-attachments/assets/fb242d4b-6f2a-4067-87c6-9e865be70ae2"/>
 </p>
+
+
+***
+
+## Persistenza dei dati
+(la trasformazione tra elementi XML e oggetti Java è stata dunque separata dalle operazioni di accesso ai file)
+inizialmente PersistenzaXML stava diventando gigantesca, l'ho suddivisa per rispettare SRP"
+PersistenzaXML: implementa Persistenza e coordina le altre classi; non conosce più i dettagli di come si costruiscono TecnicaOffensiva, Protagonista, Campo, ecc.
+DeserializzatoreTecnicheXML: conosce esclusivamente la struttura di tecniche.xml e converte i nodi in TecnicaSpeciale.
+DeserializzatorePersonaggiXML: conosce personaggi.xml, costruisce Protagonista e Avversario e risolve i tecnicaRef.
+DeserializzatoreLivelliXML: conosce livelli.xml, costruisce Livello e Campo e risolve gli avversarioRef.
+GestoreSalvataggioXML: in seguito avrà esclusivamente caricaPartita(), salvaPartita() e verificaEsistenzaSalvataggio().
+
+Questa divisione secondo me è molto migliore di creare semplicemente una classe gigantesca PersistenzaXML
+In particolare, separerei decisamente salvataggio.xml: i tre file statici sono letti dalle resources, mentre il salvataggio sarà letto e scritto fuori dalle resources. Sono proprio due meccanismi diversi, quindi metterli nella stessa classe sarebbe difficile da giustificare con SRP
