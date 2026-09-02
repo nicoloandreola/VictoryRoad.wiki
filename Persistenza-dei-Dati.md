@@ -1,10 +1,13 @@
-La persistenza di VictoryRoad è stata realizzata attraverso il **formato XML** ed è stata progettata con l'idea di essere facilmente modificabile ed estendibile in futuro. In particolare, per la lettura e la scrittura dei documenti XML sono state utilizzate le **API DOM** del framework JAXP, preferite alle API SAX in quanto i file utilizzati dall'applicazione hanno dimensioni ridotte e una struttura gerarchica sulla quale è spesso necessario effettuare accessi non necessariamente sequenziali: SAX risulterebbe più vantaggioso con documenti XML molto grandi, poiché non richiede di mantenere l'intero albero in memoria, ma in questo caso si è scelta la flessibilità e la comodità fornite da DOM.
+La persistenza di VictoryRoad è stata realizzata attraverso il **formato XML** ed è stata progettata con l'idea di essere facilmente modificabile ed estendibile in futuro. In particolare, per la lettura e la scrittura dei documenti XML sono state utilizzate le **API DOM** del framework JAXP, affiancate ad **XPath** per eseguire query sulll'albero. <br>
+
+L'approccio del _modello_ (DOM) è stato preferito a quello _ad eventi_ (SAX) in quanto i file utilizzati dall'applicazione hanno dimensioni ridotte e una struttura gerarchica sulla quale è spesso necessario effettuare accessi non necessariamente sequenziali: SAX risulterebbe più vantaggioso con documenti XML molto grandi, poiché non richiede di mantenere l'intero albero in memoria, ma in questo caso si è scelta la flessibilità e la comodità fornite da DOM.
 
 ***
 
 ## Organizzazione dei dati
 Il sistema distingue due categorie di informazioni: **dati statici** che rappresentano la configurazione iniziale del gioco e **dati dinamici** relativi alla progressione del giocatore, cioè al salvataggio/caricamento di una partita in corso. <br>
-Questa distinzione si nota anche lato codice, dove il contratto definito dall'interfaccia <Persistenza> richiede l'implementazione prima di tre metodi  riguardanti la configurazione statica iniziale del gioco e poi di altri 3 riguardanti invece dati dinamici di un salvataggio.
+
+Questa distinzione si riflette anche lato codice, sia nell'organizzazione in sotto-pacchetti, sia nel contratto definito dall'interfaccia <Persistenza> che richiede l'implementazione prima di tre metodi riguardanti la configurazione statica iniziale del gioco e poi di altri tre riguardanti invece i dati dinamici di un salvataggio. <br>
 
 ### DATI STATICI
 I dati statici descrivono gli elementi che compongono il gioco e non vengono modificati durante l'esecuzione. Sono suddivisi in tre file XML situati nella directory `src/main/resources/persistence/`
@@ -14,7 +17,8 @@ I dati statici descrivono gli elementi che compongono il gioco e non vengono mod
 
 ### DATI DINAMICI
 A differenza della configurazione iniziale, la progressione dell'utente viene creata o modificata durante l'esecuzione e per questo il file `salvataggio.xml` non è salvato dentro `src/main/resources`: la cartella **resources** contiene infatti risorse distribuite insieme all'applicazione e non è il posto dove salvare i dati che cambiano durante l’esecuzione poiché diventano read only a runtime, cioè non modificabili. <br>
-Per questo motivo, il file non viene collocato nelle resources, ma nella directory VictoryRoad creata all'interno della home dell'utente e il percorso viene costruito relativamente alla home dell’utente tramite la proprietà di sistema `user.home`, evitando path assoluti dipendenti dalla macchina su cui l’applicazione è sviluppata.
+
+Per questo motivo, il file non viene collocato nelle resources, ma nella directory VictoryRoad creata all'interno della home dell'utente e il percorso viene costruito relativamente alla home dell’utente tramite la proprietà di sistema `user.home`, evitando path assoluti dipendenti dalla macchina su cui l’applicazione è sviluppata. <br>
 
 Nel file di salvataggio vengono memorizzate esclusivamente le informazioni necessarie a ricostruire lo stato permanente della partita, in accordo con `SalvataggioDati`:
 
@@ -29,12 +33,11 @@ Nel file di salvataggio vengono memorizzate esclusivamente le informazioni neces
  
 ***
 
-## Architettura lato codice 
-Il codice che si occupa di garantire la persistenza è situato all'interno del package `persistence` ed è facilmente estendibile in quanto segue a pieno i **principi SOLID SRP, DIP e OCP**: la classe principale `PersistenzaXML` infatti implementa l'interfaccia `Persistenza`, la quale astrae il meccanismo concreto di memorizzazione definendo il contratto generale per la lettura e la scrittura dei dati. <br>
+## Architettura package `persistence`
+Il codice che si occupa di garantire la persistenza è situato all'interno del package `persistence` ed è facilmente estendibile in quanto sviluppato cercando di rispettare i **principi SOLID SRP, DIP e OCP**: la classe principale `PersistenzaXML` infatti implementa l'interfaccia `Persistenza`, la quale astrae il meccanismo concreto di memorizzazione definendo il contratto generale per la lettura e la scrittura dei dati. <br>
 
-In questo modo il resto dell'applicazione conosce l'interfaccia `Persistenza` e non `PersistenzaXML` che rappresenta l'implementazione concreta basata su XML e DOM; quindi in futuro sarebbe possibile cambiare il meccanismo di memorizzazione introducendo una nuova implementazione dell'interfaccia (ad esempio `PersistenzaJSON` o `PersistenzaSQL`) e riducendo al minimo le modifiche necessarie al resto dell'applicazione.
+In questo modo il resto dell'applicazione conosce l'interfaccia `Persistenza` e non `PersistenzaXML` che rappresenta l'implementazione concreta basata su XML e DOM; quindi in futuro sarebbe possibile cambiare il meccanismo di memorizzazione introducendo una nuova implementazione dell'interfaccia (ad esempio `PersistenzaJSON` o `PersistenzaSQL`) e riducendo al minimo le modifiche necessarie al resto dell'applicazione. <br>
 
-### Suddivisione delle Responsabilità
 Inoltre, `PersistenzaXML` non conosce i dettagli per salvare o ricostruire ogni oggetto del model, bensì si limita ad "orchestrare" queste operazioni che sono delegate alle rispettive classi di deserializzazione e serializzazione, organizzate in **sotto-pacchetti**:
 
 |`configurazione` | `salvataggio` | `utils` |
