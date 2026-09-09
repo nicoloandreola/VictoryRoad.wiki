@@ -17,6 +17,10 @@ conservare stamina in base al costo delle tecniche;
 scegliere una difesa in funzione della potenza dell'attacco.
 Sono tutte idee valide per una futura StrategiaIntelligente, ma per StrategiaCasuale sarebbe già più del necessario.
 la strategia rimane prevalentemente casuale, ma applica un semplice criterio di opportunità per evitare l'utilizzo delle tecniche di recupero quando la stamina è ancora elevata.
+
+> [!NOTE]
+> Questa Wiki non contiene una pagina dedicata alle responsabilità delle singole classi perchè basta rifarsi alla documentazione dal codice sorgente o dal seguente link
+
 ***
 
 ## Documentazione
