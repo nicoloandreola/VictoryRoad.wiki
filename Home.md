@@ -51,5 +51,5 @@ cd <repo>
 ./gradlew run
 ```
 > [!TIP]
-> Per i dettagli sull’utilizzo del gioco, fare riferimento al README dove è presente un breve tutorial. 
+> Per maggiori dettagli su come giocare, fare riferimento al TUTORIAL presente nel menù principale del gioco. 
 ---
