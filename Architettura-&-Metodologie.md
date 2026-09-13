@@ -59,7 +59,7 @@ Ogni classe e interfaccia è stata documentata mediante Javadoc, standard uffici
 In realtà spesso i metodi privati non sono accompagnati nemmeno da commenti standard visto che il loro nome è già **AUTOESPLICATIVO**: in accordo con i principi del _Clean Code_, aggiungere un commento in questi casi è praticamente inutile, quindi sono stati usati soprattutto dove era necessario spiegare una regola di dominio o una scelta non immediatamente deducibile dal codice
 
 > [!NOTE]
-> Questa Wiki non contiene una pagina dedicata alle responsabilità delle singole classi perchè basta rifarsi alla documentazione dal codice sorgente o dal seguente link
+> Per una descrizione più dettagliata delle responsabilità delle singole classi e interfacce si rimanda alla relativa documentazione Javadoc, disponibile sia nel codice sorgente sia nella rappresentazione HTML navigabile che può essere generata direttamente tramite Gradle con il task `javadoc`.
 
 
 ***
@@ -68,6 +68,7 @@ In realtà spesso i metodi privati non sono accompagnati nemmeno da commenti sta
 Durante l'intero sviluppo è stato utilizzato **Git** come sistema di controllo di versione, effettuando commit incrementali in corrispondenza delle diverse fasi di progettazione, implementazione e rifattorizzazione del progetto. In questo modo è stato possibile mantenere una cronologia delle modifiche e rendere tracciabile l'evoluzione dell'applicazione.
 
 Lato branching e merging, si è cercato di seguire il cosiddetto approccio di sviluppo **TRUNK-BASED** enunciato a lezione per la gestione delle varie funzionalità: piuttosto che avere molti rami indipendenti, cioè molte versioni parallele del progetto, il repository ha un unico ramo principale che contiene la versione stabile del progetto (_main_) e sempre da questo partono i vari rami che sviluppano nuove feature (_persistence_, _controller_, _view_). Inoltre, sempre in accordo con questo approccio, ogni volta che una nuova feature era pronta si è ricollegato subito il rispettivo ramo a quello principale, evitando di mantenere a lungo branch divergenti rispetto a quello principale.
+
 ***
 
 ## Dipendenze
