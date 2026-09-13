@@ -50,7 +50,7 @@ Il progetto è stato sviluppato utilizzando:
 * [Interfaccia Grafica](https://github.com/nicoloandreola/VictoryRoad/wiki/Interfaccia-Grafica)
 * [Estendibilità & Miglioramenti Futuri](Estendibilita)
 * [Problemi & Soluzioni](https://github.com/nicoloandreola/VictoryRoad/wiki/Problemi-&-Soluzioni)
-* [Uso dell'AI](Uso-dell-AI)
+* [Uso dell'AI](https://github.com/nicoloandreola/VictoryRoad/wiki/Uso-dell'AI)
 
 ---
 
