@@ -45,7 +45,7 @@ Il progetto è stato sviluppato utilizzando:
 
 * [Requisiti & Traccia](https://github.com/nicoloandreola/VictoryRoad/wiki/Requisiti)
 * [Architettura & Metodologie](https://github.com/nicoloandreola/VictoryRoad/wiki/Architettura-&-Metodologie)
-* [Principi SOLID & CLEAN CODE](Principi-SOLID)
+* [Principi SOLID & CLEAN CODE](https://github.com/nicoloandreola/VictoryRoad/wiki/Principi-SOLID-&-CLEAN-CODE)
 * [Persistenza dei Dati](https://github.com/nicoloandreola/VictoryRoad/wiki/Persistenza-dei-Dati)
 * [Interfaccia Grafica](https://github.com/nicoloandreola/VictoryRoad/wiki/Interfaccia-Grafica)
 * [Estendibilità & Miglioramenti Futuri](Estendibilita)
