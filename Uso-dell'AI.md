@@ -1,0 +1,1 @@
+Sull’uso dell AI dire che ha aiutato su come legare il calcio a un RPG con Inazuma Eleven, che è stata utilizzata a scopo didattico per approfondire argomenti visti a lezione e imparare argomenti nomi come le enum, le maker interface e tutte le particolarità dei javadoc
