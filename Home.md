@@ -2,21 +2,44 @@
 
 ## Descrizione 
 
-VictoryRoad è un GDR a tema calcio (fantasy) ispirato alla serie anime Inazuma Eleven. Gli alieni hanno invaso il pianeta Terra con l'obbiettivo di eliminare il calcio per sempre: l'unico modo per fermarli è sconfiggerli sul campo! <br> 
-Il giocatore potrà scegliere tra 3 protagonisti diversi per iniziare l'avventura e provare a raggiungere l'obbiettivo, affrontando avversari in duelli  1 contro 1, salendo di livello e migliorando le sue statistiche. <br> 
-Il fulcro del gioco sono le tecniche speciali. Ciascun protagonista all'inizio ha una sola tecnica speciale, ma, sconfiggendo i nemici, può apprenderne delle nuove: il giocatore sarà chiamato a sceglierne una dopo ogni vittoria e dovrà valutare la migliore per rendere il proprio personaggio più forte!    
+VictoryRoad è un GDR a tema calcio (fantasy) ambientato nell'universo di Inazuma Eleven. Gli alieni hanno invaso il pianeta Terra con l'obbiettivo di eliminare il calcio per sempre: l'unico modo per fermarli è sconfiggerli sul campo!   
 
+Il giocatore potrà scegliere tra 3 protagonisti diversi per iniziare l'avventura e provare a raggiungere l'obbiettivo, affrontando avversari in duelli  1 contro 1, salendo di livello e migliorando le sue statistiche. Il gioco è organizzato in 7 livelli, ciascuno caratterizzato da un campo e da due avversari. Ogni match si svolge come un gioco a turni, nel quale il giocatore alterna fasi offensive e difensive scegliendo tra azioni base e tecniche speciali.
 
-> [!NOTE]
-> Questa Wiki, oltre a contenere una breve descrizione del gioco, descrive:
-> * le scelte progettuali e l’organizzazione del codice
-> * i requisiti e le responsabilità individuate
-> * classi ed interfacce sviluppate, con le relative funzionalità implementate
-> * come è stata garantita la persistenza
-> * meccanismi messi a disposizione per poter integrare nuove funzionalità
-> * l’uso degli strumenti AI nello sviluppo del progetto
+Il fulcro del gioco sono proprio le tecniche speciali. Ciascun protagonista all'inizio ha una sola tecnica speciale, ma, sconfiggendo i nemici, può apprenderne delle nuove: il giocatore sarà chiamato a sceglierne una dopo ogni vittoria e dovrà valutare la migliore per rendere il proprio personaggio più forte!
 
-***
+> [!TIP]
+> Per una spiegazione completa delle regole è disponibile il **Tutorial** integrato nel menu principale dell'applicazione.
+
+---  
+
+## Funzionalità implementate
+
+* selezione del protagonista;
+* progressione attraverso 7 livelli;
+* 14 avversari e circa 30 tecniche speciali;
+* combattimenti a turni 1 contro 1;
+* sistema di stamina e resistenza;
+* modificatori delle statistiche legati ai campi;
+* apprendimento di nuove tecniche;
+* miglioramento permanente delle statistiche;
+* salvataggio e caricamento della partita tramite XML;
+* interfaccia grafica realizzata con JavaFX e FXML.
+
+---
+
+## Informazioni sul progetto
+Il progetto è stato sviluppato utilizzando:
+
+* Linguaggio: Java 25
+* Pattern architetturale: MVC
+* Build tool: Gradle
+* GUI: JavaFX (con SceneBuilder come editor grafico)
+* IDE: utilizzato: IntelliJ IDEA
+* VCS: Git & Github
+* Package richiesto: `it.unicam.cs.mpgc.rpg<129542>`
+
+---
 
 ## Indice della Wiki
 
@@ -33,23 +56,4 @@ Il fulcro del gioco sono le tecniche speciali. Ciascun protagonista all'inizio h
 
 ---
 
-## Informazioni sul progetto
 
-* Linguaggio: Java 25
-* Build tool: Gradle
-* GUI: JavaFX
-* IDE utilizzato: IntelliJ IDEA
-* Package richiesto: `it.unicam.cs.mpgc.rpg<129542>`
----
-
-## Avvio rapido
-Grazie all'alta portabilità di Gradle, fornita tramite il **Gradle Wrapper**, è possibile avviare il progetto semplicemente con i seguenti comandi, anche se non si hanno tutti gli strumenti necessari installati sulla propria macchina (pensano a tutto gli script gradlew e gradlew.bat eventualmente).
-```bash
-git clone <url>
-cd <repo>
-./gradlew build
-./gradlew run
-```
-> [!TIP]
-> Per maggiori dettagli su come giocare, fare riferimento al TUTORIAL presente nel menù principale del gioco. 
----
